@@ -1,4 +1,4 @@
-# Xmas Space Delivery (demo, v7)
+# Xmas Space Delivery (demo, v8)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
