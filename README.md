@@ -1,10 +1,10 @@
-# Xmas Space Delivery (demo, v16)
+# Xmas Space Delivery (demo, v17)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
 
-v16 menus: three complete interface themes, picked in Options > Interface or with
+v17: Mission Control interface (default). Alternate themes stay reachable via Options > Interface or
 `?ui=1` (Mission Control, default), `?ui=2` (Advent Calendar), `?ui=3` (Comic Route).
 Esc / P = pause. Settings and progress are saved in your browser.
 "Special Delivery" on the title screen is a placeholder working title.
