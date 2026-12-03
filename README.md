@@ -1,8 +1,11 @@
-# Xmas Space Delivery (demo, v17)
+# Xmas Space Delivery (demo, v18)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
+
+v18: the five training levels are hands-on: each tip waits until you actually do it (aim, move,
+lift, turn a portal, switch view, rewind...), and the tip box disappears once training is done.
 
 v17: Mission Control interface (default). Alternate themes stay reachable via Options > Interface or
 `?ui=1` (Mission Control, default), `?ui=2` (Advent Calendar), `?ui=3` (Comic Route).
