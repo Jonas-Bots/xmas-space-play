@@ -1,8 +1,11 @@
-# Xmas Space Delivery (demo, v19)
+# Xmas Space Delivery (demo, v20)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
+
+v20: you aim and fire only from cannon mode (F, click the ship, or the CANNON button); portals
+work from both faces; objects can no longer be turned (move them instead); Portal pals redesigned.
 
 v19: one fixed cannon power (aim is direction only), levels re-tuned for it, phone controls for
 lifting / turning items, tutorial progress saved, general cleanup.
@@ -15,9 +18,10 @@ v17: Mission Control interface (default). Alternate themes stay reachable via Op
 Esc / P = pause. Settings and progress are saved in your browser.
 "Special Delivery" on the title screen is a placeholder working title.
 
-Drag the aim handle to aim (the dotted line turns green when the shot will land), Space fires. Through the golden
-rings in order, then onto the tree. Drag asteroids / portals (hold RMB too to lift; Shift+wheel turns), 1/2/3 or Tab
-switch views, hold Q to slow and rewind time, E to speed up. F = follow cam / cannon view. Gravity only inside each glowing field.
+F (or click the ship) climbs into the cannon: the mouse aims (the dotted line turns green when the shot will land),
+click or Space fires; F / Esc gets you out. Through the golden rings, then onto the tree. Drag asteroids / portals
+(hold RMB too to lift), 1/2/3 or Tab switch views, hold Q to slow and rewind time, E to speed up. F during a flight
+skips the follow cam. Gravity only inside each glowing field.
 
 Credits: planet textures for Saturn + rings, Uranus, Neptune, Earth and Venus clouds by
 Solar System Scope (CC BY 4.0); other planet maps and the Moon: NASA (public domain).
