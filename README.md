@@ -1,8 +1,13 @@
-# Xmas Space Delivery (demo, v20)
+# Xmas Space Delivery (demo, v21)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
+
+v21: new final level, Meteor shower (from kingzonas's sketch): a giant black hole bends the shot up
+through a flat ring, past a falling meteor (wait for the dots to go green) and round a heavy rock.
+A full run now takes about 4 minutes: Ring-a-ding merged into Fire!, Hoop run cut, shorter tutorial
+text and quicker transitions. 7 levels: 4 training + 3 deliveries. Old level progress resets once.
 
 v20: you aim and fire only from cannon mode (F, click the ship, or the CANNON button); portals
 work from both faces; objects can no longer be turned (move them instead); Portal pals redesigned.
