@@ -1,8 +1,12 @@
-# Xmas Space Delivery (demo, v21)
+# Xmas Space Delivery (demo, v22)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
+
+v22: the final level is now Rock-it science (kingzonas's sketch, corrected): the "meteor" is an
+asteroid you drag. It starts in the way; drag it along the dotted line onto the ghost spot and its
+pull bends the shot through the last ring onto the tree. The scripted meteor is gone.
 
 v21: new final level, Meteor shower (from kingzonas's sketch): a giant black hole bends the shot up
 through a flat ring, past a falling meteor (wait for the dots to go green) and round a heavy rock.
