@@ -1,8 +1,13 @@
-# Xmas Space Delivery (demo, v22)
+# Xmas Space Delivery (demo, v23)
 
 Play: https://jonas-bots.github.io/xmas-space-play/
 
 Godot 4.7 single-threaded web build. Source is private.
+
+v23: top-down (kingzonas's call). Still 3D, but everything plays on one flat plane seen from a fixed
+three-quarter angle (50 deg down, 45 deg round). No view switching, no lifting. Get in the cannon
+(F, click the ship, or CANNON), point at the plane to aim (A / D or W / S fine-aim), click or Space to
+fire. Drag rocks and portals across the plane; Q / E rewind and fast-forward time; wheel zooms.
 
 v22: the final level is now Rock-it science (kingzonas's sketch, corrected): the "meteor" is an
 asteroid you drag. It starts in the way; drag it along the dotted line onto the ghost spot and its
